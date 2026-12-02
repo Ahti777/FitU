@@ -37,6 +37,6 @@ Ir al gimnasio a menudo implica pequeñas fricciones: no saber dónde está una 
 ---
  
 <div align="center">
-Hecho por Marcos Villagómez y Artem Zimin.
+Hecho por Artem Zimin.
  
 </div>
